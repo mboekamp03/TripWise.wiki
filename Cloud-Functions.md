@@ -63,3 +63,4 @@ function compareData(answers, destination) {
   return difference;
 }
 ```
+This function holds the difference between the user's data and a given destination's data as an integer called `difference`. It first compares the climate info, which is an integer value between 1 - 5. It take the absolute value of the difference between the two values to calculate the difference. The function then iteratively looks at each key value pair in the `environment` key, which are stored as boolean values. If the values between the user's answer and the destination do not match, it increments `difference`. The same is done for the activities, which are stored in the `activity`, because the value of each activity key is also a boolean value. Once this has completed, the total difference has been calculated for the given destination, and it is then returned back to the `matchDestinations` cloud function.
