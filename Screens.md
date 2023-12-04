@@ -5,7 +5,7 @@ In order to be able to use the Tripwise app, a user must have an account. If a u
 
 ![Screenshot from 2023-12-04 12-26-56](https://github.com/mboekamp03/TripWise/assets/55963487/3802236b-cb55-4343-8f42-4a6c79f96c4c)
 
-This is what our block's look like for the sign up/sign in screen
+This is what our block's look like for the sign up/sign in screen. In here we have a variety of variables that are local app variables as well as stored variables. App variables are going to be the ones that will be stored in our firebase database and app variables are going to be local to the app. Some of these variables are just used for the sole control of what screen you are currently on while others In this screen we have the option for users to save their sign in data into the application.
 
 
 ## Selection screen
