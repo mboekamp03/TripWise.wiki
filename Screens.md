@@ -5,7 +5,9 @@ In order to be able to use the Tripwise app, a user must have an account. If a u
 
 ![Screenshot from 2023-12-04 12-26-56](https://github.com/mboekamp03/TripWise/assets/55963487/3802236b-cb55-4343-8f42-4a6c79f96c4c)
 
-This is what our block's look like for the sign up/sign in screen. In here we have a variety of variables that are local app variables as well as stored variables. App variables are going to be the ones that will be stored in our firebase database and app variables are going to be local to the app. Some of these variables are just used for the sole control of what screen you are currently on while others In this screen we have the option for users to save their sign in data into the application.
+This is what our blocks look like for the sign up/sign in screen. In here we have different sets of variables which are app variables as well as stored variables. App variables are going to be the ones that will be stored in our firebase database and stored variables are going to be local to the app. Some of the app variables are just used for the sole control of what screen you are currently on and what options populate to that screen by using logic. The stored variables are for users to save their sign in data into the application in case they want to remember their account information. To the right, the blocks in purple, you can see 2 functions which are sign up and sign in. This is where the magic of our sign up or sign in screen comes in. 
+
+The first function which is sign up does a check to make sure that the password input by the user in both the password input box and the password confirmation input box matches, if not, the program will show an error code in the label that is at the bottom of the screen stating that the passwords do not match(you can see this label on the screenshot above). If the passwords do match then that function initializes the firebase sign up function which takes the email input and password input and sends those values over to firebase to be stored, however, before that is stored in firebase the user must verify their account on their email. 
 
 
 ## Selection screen
