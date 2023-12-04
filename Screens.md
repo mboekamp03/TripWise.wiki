@@ -1,6 +1,12 @@
-## Sign up/in screen
+## Sign up/Sign in screen
 ![Screenshot from 2023-12-04 12-26-40](https://github.com/mboekamp03/TripWise/assets/55963487/d5d36a51-98ad-466e-b5a6-4292cbf03b3e)
+
+In order to be able to use the Tripwise app, a user must have an account. If a user does not have an account for Tripwise, they can sign up for one by filling the information out in the input fields and then clicking on the sign up button. This button will take the data input into the app and push it to to firebase database in order to store the user's information under the authentication database within firebase. 
+
 ![Screenshot from 2023-12-04 12-26-56](https://github.com/mboekamp03/TripWise/assets/55963487/3802236b-cb55-4343-8f42-4a6c79f96c4c)
+
+This is what our block's look like for the sign up/sign in screen
+
 
 ## Selection screen
 ![Screenshot from 2023-12-04 12-27-15](https://github.com/mboekamp03/TripWise/assets/55963487/8aa84aeb-befa-48f5-a7a3-a3b0dabc0225)
