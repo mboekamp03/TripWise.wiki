@@ -25,6 +25,9 @@ The code for this screen is very simple. The only moving components here are two
 
 ## Quiz screen
 ![Screenshot from 2023-12-04 12-27-55](https://github.com/mboekamp03/TripWise/assets/55963487/c83a77c2-9ebc-47d1-8bb3-7c97015c6b2e)
+
+This is the main component of our program: The quiz screen. The quiz screen is essentially a quiz that contains over 20+ different options and settings that you can choose that will affect the outcome of the results of destination that the algorithm will suggest to the user. This quiz was made from some of the most frequently asked questions about taking a vacation. We wanted to make sure that the questions on the quiz were meaningful and that the user can relate to them. 
+
 ![Screenshot from 2023-12-04 12-29-05](https://github.com/mboekamp03/TripWise/assets/55963487/fe20a430-9822-485e-9ad0-2d0bd701eafd)
 
 ## Load/Results screen
