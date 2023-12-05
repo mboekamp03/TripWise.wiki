@@ -26,9 +26,11 @@ The code for this screen is very simple. The only moving components here are two
 ## Quiz screen
 ![Screenshot from 2023-12-04 12-27-55](https://github.com/mboekamp03/TripWise/assets/55963487/c83a77c2-9ebc-47d1-8bb3-7c97015c6b2e)
 
-This is the main component of our program: The quiz screen. The quiz screen is essentially a quiz that contains over 20+ different options and settings that you can choose that will affect the outcome of the results of destination that the algorithm will suggest to the user. This quiz was made from some of the most frequently asked questions about taking a vacation. We wanted to make sure that the questions on the quiz were meaningful and that the user can relate to them. 
+This is the main component of our program: The quiz screen. The quiz screen is essentially a screen that contains over 20+ different options and settings that you can choose or input that will go through our algorithm inside the cloud which will then return some suggested vacation places to the user based on what they have answered. This quiz was made from some of the most frequently asked questions about taking a vacation. We wanted to make sure that the questions on the quiz were meaningful and that the user can relate to them. Once the user has finished the quiz, they click on the submit button which later 
 
 ![Screenshot from 2023-12-04 12-29-05](https://github.com/mboekamp03/TripWise/assets/55963487/fe20a430-9822-485e-9ad0-2d0bd701eafd)
+
+These are the blocks that are in the backend of our quiz screen. This contains a bunch of initialized app variables that are all assigned to each one of the questions from the quiz. When the screen opens we have a conditional that sets all of the variables in the app to false in case that the user wants to take the quiz again. The user then proceed to fill out the quiz and and the variables are going to get new values given to them depending if the user modify them or not (for example, clicking on a checkbox or adjusting the weather slider). Once the user is done with the quiz, the user then clicks the submit button which then takes whatever the last value to each of the variables in the quiz and uploads them into firebase under the user's realtime database. This will then direct the user to the load screen. 
 
 ## Load/Results screen
 ![Screenshot from 2023-12-04 12-29-38](https://github.com/mboekamp03/TripWise/assets/55963487/1fafa94a-a45b-41da-b1e6-e7951ebedf6b)
