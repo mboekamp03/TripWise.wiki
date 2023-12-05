@@ -16,6 +16,10 @@ The other function from this screen is sign in. The sign in function calls a fir
 
 The selection introduces the user to 2 different concepts in our apps: searching all the destinations supported by Tripwise or taking a personality Quiz. If you choose to search for the destinations, you will then be redirected to another screen named "Destination List" in which you will be able to see our currently supported destinations which are: Texas, Rhode Island, California, Boston, New York City, Miami, Hawaii, Chicago, Washington DC and Ogunquit Maine. 
 
+The second option is the one where the magic of our program works: the personality quiz. We have created a personality-like quiz that the user has to answer and depending on their response they will be getting a list of results to what destinations our algorithm recommends to the user based on their needs. By clicking on the quiz button on the selection screen, you will be sent to the quiz screen which the user then has to fill out and submit. 
+
+The code for this screen is very simple. The only moving components here are two buttons that will send you to the appropriate screen based on what you click. If you click on search destinations, you will be sent to a list of destinations supported by the app. If you click on quiz, you get directed to the quiz.
+
 ![Screenshot from 2023-12-04 12-27-33](https://github.com/mboekamp03/TripWise/assets/55963487/7afd52c3-f7ee-44c1-9447-7c2b01d4fa58)
 
 ## Quiz screen
