@@ -21,7 +21,8 @@ The first function which is sign up does a check to make sure that the password 
 ## Load/Results screen
 ![Screenshot from 2023-12-04 12-29-38](https://github.com/mboekamp03/TripWise/assets/55963487/1fafa94a-a45b-41da-b1e6-e7951ebedf6b)
 ![Screenshot from 2023-12-04 12-30-59](https://github.com/mboekamp03/TripWise/assets/55963487/e0622cc8-4e7b-4bef-bfbe-739069c32dae)
-### Further explanation
+
+This screen serves as both a screen that shows results and a loading screen while the results are being calculated. In the screens code blocks, a GET request is sent to a cloud function with the user's id as a query parameter, and this should result a list of the three most compatible destinations in the response. Assuming the request is successful, the information is cleaned, parsed, and the names of the destinations are then places on navigation buttons that will navigate to the corresponding page, and all of the relevant page elements are rendered visible. If the request is unsuccessful, the error is displayed on the page.
 
 ## Sign out screen
 ![Screenshot from 2023-12-04 12-31-29](https://github.com/mboekamp03/TripWise/assets/55963487/c1ab975d-300c-4095-95ea-2498175887c1)
