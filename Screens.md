@@ -13,6 +13,9 @@ The other function from this screen is sign in. The sign in function calls a fir
 
 ## Selection screen
 ![Screenshot from 2023-12-04 12-27-15](https://github.com/mboekamp03/TripWise/assets/55963487/8aa84aeb-befa-48f5-a7a3-a3b0dabc0225)
+
+The selection introduces the user to 2 different concepts in our apps: searching all the destinations supported by Tripwise or taking a personality Quiz. If you choose to search for the destinations, you will then be redirected to another screen named "Destination List" in which you will be able to see our currently supported destinations which are: Texas, Rhode Island, California, Boston, New York City, Miami, Hawaii, Chicago, Washington DC and Ogunquit Maine. 
+
 ![Screenshot from 2023-12-04 12-27-33](https://github.com/mboekamp03/TripWise/assets/55963487/7afd52c3-f7ee-44c1-9447-7c2b01d4fa58)
 
 ## Quiz screen
