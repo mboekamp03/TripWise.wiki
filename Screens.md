@@ -54,4 +54,4 @@ This is the sign out screen which we also like calling the session screen. This 
 
 ![Screenshot from 2023-12-04 12-32-14](https://github.com/mboekamp03/TripWise/assets/55963487/4cc9c292-1333-4060-9ed0-4310615b5935)
 
-These are the blocks that compose the sign out screen. Essentially, if the user clicks on sign out, the app will then take the user back to the sign out screen if the user successfully signed out. Otherwise if the user clicks on the change password link
+These are the blocks that compose the sign out screen. Essentially, if the user clicks on sign out, the app will then take the user back to the sign in screen if the user successfully signed out. This is done by the firebase sign out function which logs out the user from the app or it shows an error in case there was an error during the sign out process. Otherwise if the user clicks on the change password button, this initializes a firebase reset password procedure which will send a password reset link to the user's email address.
