@@ -26,7 +26,7 @@ The code for this screen is very simple. The only moving components here are two
 ## Quiz screen
 ![Screenshot from 2023-12-04 12-27-55](https://github.com/mboekamp03/TripWise/assets/55963487/c83a77c2-9ebc-47d1-8bb3-7c97015c6b2e)
 
-This is the main component of our program: The quiz screen. The quiz screen is essentially a screen that contains over 20+ different options and settings that you can choose or input that will go through our algorithm inside the cloud which will then return some suggested vacation places to the user based on what they have answered. This quiz was made from some of the most frequently asked questions about taking a vacation. We wanted to make sure that the questions on the quiz were meaningful and that the user can relate to them. Once the user has finished the quiz, they click on the submit button which later 
+This is the main component of our program: The quiz screen. The quiz screen is essentially a screen that contains over 20+ different options and settings that you can choose or input that will go through our algorithm we have inside the cloud which will then return some suggested vacation places to the user based on the needs they stated on the quiz. This quiz was made from some of the most frequently asked questions about taking a vacation since we wanted to make sure that the questions on the quiz were meaningful and that the user can relate to them. Once the user has finished the quiz, they click on the submit button which will take their quiz answers and store them inside of our firebase realtime data base.
 
 ![Screenshot from 2023-12-04 12-29-05](https://github.com/mboekamp03/TripWise/assets/55963487/fe20a430-9822-485e-9ad0-2d0bd701eafd)
 
@@ -34,16 +34,24 @@ These are the blocks that are in the backend of our quiz screen. This contains a
 
 ## Destination List
 ![Screenshot from 2023-12-07 09-37-15](https://github.com/mboekamp03/TripWise/assets/55963487/399efbf9-d181-4906-8cad-529b7e450b44)
+
+This is the destination list screen. This screen is the one that you get redirected to in case you choose to not take the quiz. This screen contains all of the currently supported destinations available on Tripwise. As more destinations get added, these will be reflected here. The main purpose of this screen is for the user to scroll through and see if any of the destinations seem appealing to them. Once they click on a destination, lets say Boston, it will redirect the user to the Boston screen which will contain more information about the destination for the user to read. From There they would be able to find more information about the destination. 
+
 ![Screenshot from 2023-12-07 09-37-29](https://github.com/mboekamp03/TripWise/assets/55963487/dc4b3655-5201-44ed-9b69-470a7e4726fc)
 
-This screen is an optional screen that lists the destinations that we handle. It can be accessed through the drawer navigator. It provides users the option to look at destinations that were not suggested to them through the quiz.
+These are the blocks that make up this screen. This screen essentially just sends user to the desired destination if they click on the box with the destination name. For example, if the user chooses New York City, the app will take the user to the New York City screen. Essentially each button on the blocks here will just take you to the desired screen.
 
 ## Load/Results screen
 ![Screenshot from 2023-12-04 12-29-38](https://github.com/mboekamp03/TripWise/assets/55963487/1fafa94a-a45b-41da-b1e6-e7951ebedf6b)
 ![Screenshot from 2023-12-04 12-30-59](https://github.com/mboekamp03/TripWise/assets/55963487/e0622cc8-4e7b-4bef-bfbe-739069c32dae)
 
-This screen serves as both a screen that shows results and a loading screen while the results are being calculated. In the screens code blocks, a GET request is sent to a cloud function with the user's id as a query parameter, and this should result a list of the three most compatible destinations in the response. Assuming the request is successful, the information is cleaned, parsed, and the names of the destinations are then places on navigation buttons that will navigate to the corresponding page, and all of the relevant page elements are rendered visible. If the request is unsuccessful, the error is displayed on the page.
+This screen serves as both a screen that shows results and a loading screen while the results are being calculated. In the screens code blocks, a GET request is sent to a cloud function with the user's id as a query parameter, and this should result a list of the three most compatible destinations in the response based on what they answered in the quiz. Assuming the request is successful, the information is cleaned, parsed, and the names of the destinations are then places on navigation buttons that will navigate to the corresponding page, and all of the relevant page elements are rendered visible. If the request is unsuccessful, the error is displayed on the page.
 
 ## Sign out screen
 ![Screenshot from 2023-12-04 12-31-29](https://github.com/mboekamp03/TripWise/assets/55963487/c1ab975d-300c-4095-95ea-2498175887c1)
+
+This is the sign out screen which we also like calling the session screen. This is a screen which allows the user to sign out of the app in case they are done using the app or reset their password in case they would like to reset their password. It is a simple screen and it only contains two buttons.
+
 ![Screenshot from 2023-12-04 12-32-14](https://github.com/mboekamp03/TripWise/assets/55963487/4cc9c292-1333-4060-9ed0-4310615b5935)
+
+These are the blocks that compose the sign out screen. Essentially, if the user clicks on sign out, the app will then take the user back to the sign out screen if the user successfully signed out. Otherwise if the user clicks on the change password link
