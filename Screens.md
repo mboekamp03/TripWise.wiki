@@ -30,7 +30,13 @@ This is the main component of our program: The quiz screen. The quiz screen is e
 
 ![Screenshot from 2023-12-04 12-29-05](https://github.com/mboekamp03/TripWise/assets/55963487/fe20a430-9822-485e-9ad0-2d0bd701eafd)
 
-These are the blocks that are in the backend of our quiz screen. This contains a bunch of initialized app variables that are all assigned to each one of the questions from the quiz. When the screen opens we have a conditional that sets all of the variables in the app to false in case that the user wants to take the quiz again. The user then proceed to fill out the quiz and and the variables are going to get new values given to them depending if the user modify them or not (for example, clicking on a checkbox or adjusting the weather slider). Once the user is done with the quiz, the user then clicks the submit button which then takes whatever the last value to each of the variables in the quiz and uploads them into firebase under the user's realtime database. This will then direct the user to the load screen. 
+These are the blocks that are in the backend of our quiz screen. This contains a bunch of initialized app variables that are all assigned to each one of the questions from the quiz. When the screen opens we have a conditional that sets all of the variables in the app to false in case that the user wants to take the quiz again. The user then proceed to fill out the quiz and and the variables are going to get new values given to them depending if the user modify them or not (for example, clicking on a checkbox or adjusting the weather slider). Once the user is done with the quiz, the user then clicks the submit button which then takes whatever the last value to each of the variables in the quiz and uploads them into firebase under the user's realtime database. This will then direct the user to the load screen.
+
+## Destination List
+![Screenshot from 2023-12-07 09-37-15](https://github.com/mboekamp03/TripWise/assets/55963487/399efbf9-d181-4906-8cad-529b7e450b44)
+![Screenshot from 2023-12-07 09-37-29](https://github.com/mboekamp03/TripWise/assets/55963487/dc4b3655-5201-44ed-9b69-470a7e4726fc)
+
+This screen is an optional screen that lists the destinations that we handle. It can be accessed through the drawer navigator. It provides users the option to look at destinations that were not suggested to them through the quiz.
 
 ## Load/Results screen
 ![Screenshot from 2023-12-04 12-29-38](https://github.com/mboekamp03/TripWise/assets/55963487/1fafa94a-a45b-41da-b1e6-e7951ebedf6b)
