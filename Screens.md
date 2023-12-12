@@ -28,7 +28,8 @@ The code for this screen is very simple. The only moving components here are two
 
 This is the main component of our program: The quiz screen. The quiz screen is essentially a screen that contains over 20+ different options and settings that you can choose or input that will go through our algorithm we have inside the cloud which will then return some suggested vacation places to the user based on the needs they stated on the quiz. This quiz was made from some of the most frequently asked questions about taking a vacation since we wanted to make sure that the questions on the quiz were meaningful and that the user can relate to them. Once the user has finished the quiz, they click on the submit button which will take their quiz answers and store them inside of our firebase realtime data base.
 
-![Screenshot from 2023-12-07 11-14-47](https://github.com/mboekamp03/TripWise/assets/55963487/ce8a72eb-a871-4997-b908-f89c1984c582)
+![Screenshot from 2023-12-12 10-35-27](https://github.com/mboekamp03/TripWise/assets/55963487/338f4c7e-5c4f-4f6e-9af4-06569b1581ff)
+
 
 These are the blocks for our quiz screen. The user will fill out the quiz and the relevant values will change (for example, clicking on a checkbox or adjusting the weather slider). Once the user is done with the quiz, the user then clicks the submit button which then takes every value in the quiz and uploads them into firebase under the user's realtime database. This will then direct the user to the load screen.
 
