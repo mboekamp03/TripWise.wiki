@@ -60,4 +60,34 @@ These are the blocks that compose the sign out screen. Essentially, if the user 
 ## Destination screens
 ![Screenshot from 2023-12-12 10-22-37](https://github.com/mboekamp03/TripWise/assets/55963487/8f07950c-53a2-4ee2-a6a5-a36fcc678d79)
 
+![image](https://github.com/mboekamp03/TripWise/assets/55963487/3ed1ba4c-f5d1-4566-bd3b-b6f4926b9323)
+
 This is a destination screen. We have a total of ten for this version of our project, and it contains the name of the location, some pictures, and a brief description. It also allows the user to navigate to a page that contains lodging information.
+
+## Destination List Dates
+![image](https://github.com/mboekamp03/TripWise/assets/55963487/d864395d-1b94-4c22-86b7-a860ced68ec3)
+
+![image](https://github.com/mboekamp03/TripWise/assets/55963487/1ce94c5c-3f6a-47a7-b08e-de5420a0378d)
+
+This screen is used when viewing destinations from the "Selection Screen" and allows the user to specify departure and return dates. This is so that the APIs can function properly, as they require dates as a part of the API GET request.
+
+## API Selector
+![image](https://github.com/mboekamp03/TripWise/assets/55963487/a2b6f1ac-e66f-46c0-9911-f652f97f45da)
+
+![image](https://github.com/mboekamp03/TripWise/assets/55963487/f246cda8-f446-4e0e-abfd-8842871a3d5c)
+
+This screen is reached through any of the destination screens by pressing the "See Available Lodging" button, and allows the user to view either Airbnbs or hotels that are available in the area.
+
+## Destination-Airbnb
+![image](https://github.com/mboekamp03/TripWise/assets/55963487/b7dbdb54-a2ad-4beb-b8bb-51a40e0b8ad0)
+
+![image](https://github.com/mboekamp03/TripWise/assets/55963487/c6638012-9283-4dce-bd4c-6ad40e9274f2)
+
+This screen is responsible for displaying available Airbnbs for the selected destination. It makes a GET request to the Airbnb API and dynamically creates elements on the screen corresponding to each destination by using the information returned in the HTTP response.
+
+## Destination-Hotel
+![image](https://github.com/mboekamp03/TripWise/assets/55963487/c4cd026a-ac58-445c-811f-b193b898ba5b)
+
+![image](https://github.com/mboekamp03/TripWise/assets/55963487/c668a334-e224-4a7c-b56d-cc26bf7a5739)
+
+This screen is responsible for displaying available hotels for the selected destination. It makes a GET request to the Booking.com Hotels API and dynamically creates elements on the screen corresponding to each destination by using the information returned in the HTTP response. It also contains coordinate information for each destination, as the API requires each destination to be represented as a set of coordinates in the GET request.
