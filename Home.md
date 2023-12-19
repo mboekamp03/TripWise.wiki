@@ -1,3 +1,5 @@
+![image](https://github.com/mboekamp03/TripWise/assets/55963487/955c3759-b695-41f6-9eea-394a45ad4bf0)
+
 Welcome to the TripWise Developer wiki!
 
 ## What is TripWise?
