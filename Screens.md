@@ -91,3 +91,19 @@ This screen is responsible for displaying available Airbnbs for the selected des
 ![image](https://github.com/mboekamp03/TripWise/assets/55963487/b225797c-edb1-4e55-9119-b96f71fc6b1f)
 
 This screen is responsible for displaying available hotels for the selected destination. It makes a GET request to the Booking.com Hotels API and dynamically creates elements on the screen corresponding to each destination by using the information returned in the HTTP response. It also contains coordinate information for each destination, as the API requires each destination to be represented as a set of coordinates in the GET request.
+
+## Destination-ChatGPT
+![image](https://github.com/mboekamp03/TripWise/assets/55963487/4beb860f-6656-4443-bf02-e7b1a014cdb6)
+
+![image](https://github.com/mboekamp03/TripWise/assets/55963487/4eb1d0aa-0a02-4bd3-b801-ca5f0682e221)
+
+This screen provides a sample travel guide by using the ChatGPT API to generate a travel plan for the selected destination over the duration of time selected by the user.
+
+## Destination-Flight
+![image](https://github.com/mboekamp03/TripWise/assets/55963487/5eb3ab01-0617-42aa-a2ff-31753fef152f)
+
+![image](https://github.com/mboekamp03/TripWise/assets/55963487/a6a0377b-90f2-4e15-999c-be053531959c)
+
+![image](https://github.com/mboekamp03/TripWise/assets/55963487/61131076-aeba-4e2b-9d31-f8461fbfb6bc)
+
+This screen shows available flights to the selected destination that are gathered from a GET request to the Booking.com Flights API. It dynamically creates entries for each flight from the information gathered from the information returned in the HTTP response.
