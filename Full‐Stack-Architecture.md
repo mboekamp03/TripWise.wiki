@@ -1,4 +1,4 @@
-![architechture_diagram(1)(1)(1) drawio](https://github.com/mboekamp03/TripWise/assets/55963487/383689d0-add6-41a0-8e11-8ccccd59ea1f)
+![architechture_final drawio](https://github.com/mboekamp03/TripWise/assets/55963487/c4c13058-4fa6-4abc-a5b4-42ce37623c87)
 
 - [Database details](https://github.com/mboekamp03/TripWise/wiki/Database)
 - [Cloud function details](https://github.com/mboekamp03/TripWise/wiki/Cloud-Functions)
