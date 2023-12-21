@@ -48,7 +48,7 @@ These are the blocks that make up this screen. This screen essentially just send
 
 This screen serves as both a screen that shows results and a loading screen while the results are being calculated. In the screens code blocks, a GET request is sent to a cloud function with the user's id as a query parameter, and this should result a list of the three most compatible destinations in the response based on what they answered in the quiz. Assuming the request is successful, the information is cleaned, parsed, and the names of the destinations are then places on navigation buttons that will navigate to the corresponding page, and all of the relevant page elements are rendered visible. If the request is unsuccessful, the error is displayed on the page.
 
-**IMPORTANT NOTE**: This screen will not work properly in a web preview, as Thunkable has issues dealing with cloud functions in the web preview for reasons that remain unclear. It is guaranteed to work in the Thunkable Live app and in an APK/AAB.
+**IMPORTANT NOTE**: This screen will not work properly in a web preview, as Thunkable has issues dealing with cloud functions in the web preview for reasons that remain unclear. It is guaranteed to work in the Thunkable Live app and in an APK/AAB. You can also use [this link](https://us-central1-tripwise-dc033.cloudfunctions.net/matchDestinations?user_id=sample_user) previously used for testing to confirm that it works.
 
 ## Sign out screen
 ![Screenshot from 2023-12-04 12-31-29](https://github.com/mboekamp03/TripWise/assets/55963487/c1ab975d-300c-4095-95ea-2498175887c1)
